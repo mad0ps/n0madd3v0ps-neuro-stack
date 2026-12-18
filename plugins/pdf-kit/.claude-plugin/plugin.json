@@ -1,0 +1,12 @@
+{
+  "name": "pdf-kit",
+  "description": "Markdown to styled PDF: dark full-bleed theme for screens, light A4 theme for print, plus pixel checks for broken pages.",
+  "version": "0.1.0",
+  "author": {
+    "name": "mad0ps"
+  },
+  "homepage": "https://github.com/mad0ps/n0madd3v0ps-neuro-stack/tree/main/plugins/pdf-kit",
+  "repository": "https://github.com/mad0ps/n0madd3v0ps-neuro-stack",
+  "license": "MIT",
+  "keywords": ["pdf", "markdown", "weasyprint", "dark-theme", "print"]
+}

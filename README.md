@@ -8,12 +8,24 @@ One set of skills, a thin wrapper per agent, installed with each agent's own plu
 | # | Path | What it is |
 |---|---|---|
 | 1 | [`guides/claude-code-long-sessions.md`](guides/claude-code-long-sessions.md) | Checklist for running long autonomous Claude Code sessions safely: instructions, auto mode, deny rules, sandbox, cloud, tests, hooks, CI, review, orchestration. Based on [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/) (Dec 2026), every item links to the original. [Русская версия](guides/claude-code-long-sessions.ru.md) |
+| 2 | [`plugins/pdf-kit`](plugins/pdf-kit) | Plugin. Markdown to styled PDF: dark full-bleed theme for screens, light A4 theme for print, plus pixel checks for broken pages |
 
-**Quick start:** open Claude Code at the root of your repo and paste the [installer prompt](guides/claude-code-long-sessions.md#installer-prompt) from the guide. It audits what you already have and walks you through the gaps, one change at a time.
+**Quick start (guide):** open Claude Code at the root of your repo and paste the [installer prompt](guides/claude-code-long-sessions.md#installer-prompt) from the guide. It audits what you already have and walks you through the gaps, one change at a time.
+
+## Install the plugins
+
+Claude Code:
+
+```sh
+claude plugin marketplace add mad0ps/n0madd3v0ps-neuro-stack
+claude plugin install pdf-kit@neuro-stack
+```
+
+OpenCode: coming next.
 
 ## How the stack is organized
 
-> Status: plugins are planned, not published yet. Only the guide is here today.
+> Status: Claude Code plugins are live; the OpenCode wrappers are next.
 
 The same skill files work in several agents: OpenCode reads the `SKILL.md` format, including from `.claude/skills` ([OpenCode docs: Skills](https://opencode.ai/docs/skills/)). What differs is the packaging, so each plugin keeps its skills in one place and adds a small wrapper per agent:
 
@@ -33,14 +45,9 @@ n0madd3v0ps-neuro-stack/
         └── hooks/                      Claude Code only
 ```
 
-Planned install commands, once the first plugin ships:
+Planned OpenCode install, once the wrappers ship:
 
 ```sh
-# Claude Code
-claude plugin marketplace add mad0ps/n0madd3v0ps-neuro-stack
-claude plugin install <plugin>@<marketplace>
-
-# OpenCode 2.x
 opencode plugin add 'github:mad0ps/n0madd3v0ps-neuro-stack#main::path:plugins/<plugin>'
 ```
 

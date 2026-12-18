@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "neuro-stack",
+  "description": "Skills and plugins for AI coding agents by mad0ps (n0madd3v0ps).",
+  "owner": {
+    "name": "mad0ps"
+  },
+  "plugins": [
+    {
+      "name": "pdf-kit",
+      "description": "Markdown to styled PDF: dark full-bleed theme for screens, light A4 theme for print, plus pixel checks for broken pages.",
+      "version": "0.1.0",
+      "author": {
+        "name": "mad0ps"
+      },
+      "source": "./plugins/pdf-kit",
+      "category": "productivity",
+      "homepage": "https://github.com/mad0ps/n0madd3v0ps-neuro-stack/tree/main/plugins/pdf-kit"
+    }
+  ]
+}
